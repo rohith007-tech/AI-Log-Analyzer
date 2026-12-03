@@ -12,6 +12,20 @@ export async function login(email, password) {
   setToken(data.access_token);
   return data;
 }
+export async function googleLogin(credential) {
+  const res = await fetch(`${API_BASE}/google`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ credential })
+  });
+
+  const data = await res.json();
+
+  if (!res.ok) throw new Error(data.error || 'Google login failed');
+
+  setToken(data.access_token);
+  return data;
+}
 
 export async function registerUser(email, name, password) {
   const res = await fetch(`${API_BASE}/register`, {
