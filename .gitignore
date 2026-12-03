@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv/
+
+# Environment Variables
+.env
+.env.local
+
+# Databases and Local Storage
+instance/
+app.db
+*.sqlite3
+celerybeat-schedule
+celerybeat.pid
+
+# ChromaDB and Embeddings Cache
+chroma_db/
+.cache/
+
+# Node/Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+yarn.lock
+
+# IDE / OS Files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
